@@ -2,6 +2,22 @@ import { Blog } from "@/types/blog";
 
 const blogData: Blog[] = [
   {
+    id: 83,
+    title: "Solar for Sugarcane Mills and Khandsari Units in UP 2026: Cut Your UPPCL Bill by 50-70 Percent and Pay Back in 2-4 Years",
+    paragraph:
+      "Uttar Pradesh produces more sugarcane than any other state in India, and the sugar mills, khandsari units, and jaggery operations in Sitapur, Hardoi, Barabanki, Raebareli, and Lucknow pay UPPCL industrial bills of Rs 80,000 to Rs 20 lakh per month running crushing rollers, centrifuges, conveyors, and boiler feed pumps. A correctly sized rooftop or ground-mounted solar system covers 50 to 70 percent of daytime plant load, the 40 percent accelerated depreciation benefit returns Rs 6 to Rs 17 lakh in year one for businesses in the 30 percent tax bracket, and payback periods of two to four years make solar one of the strongest financial investments available to sugarcane processing businesses in Uttar Pradesh in 2026.",
+    image: "/images/blog/solar_savings.png",
+    author: {
+      name: "Ravi Sharma",
+      image: "/images/blog/author.jpg",
+      designation: "Solar Consultant",
+    },
+    tags: ["solar sugarcane mill UP", "khandsari solar Barabanki", "sugar mill solar UP 2026"],
+    publishDate: "November 2026",
+    slug: "solar-for-sugarcane-mills-up",
+    readTime: "7 min read",
+  },
+  {
     id: 82,
     title: "Solar for Highway Dhabas and Roadside Restaurants in UP 2026: Cut UPPCL Bills and Diesel Costs by 60-80 Percent",
     paragraph:
