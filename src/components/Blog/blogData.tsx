@@ -2,6 +2,22 @@ import { Blog } from "@/types/blog";
 
 const blogData: Blog[] = [
   {
+    id: 84,
+    title: "Solar for Plastic Factories in UP 2026: Cut Your UPPCL Bill by 50-70 Percent and Pay Back in 2-4 Years",
+    paragraph:
+      "Plastic manufacturing units in Kanpur, Lucknow, Unnao, Barabanki, and Raebareli pay UPPCL industrial bills of Rs 1.5 lakh to Rs 4.5 lakh per month running injection moulding machines, extruders, blow moulding lines, and compressors on three-phase connections at Rs 7-9 per unit. Their daytime-heavy production shifts align almost perfectly with solar generation hours, large industrial rooftops can accommodate 50 kW to 300 kW systems, and the 40 percent accelerated depreciation benefit returns Rs 4-5 lakh in year one for businesses in the 30 percent tax bracket - making solar one of the strongest financial investments available to plastic factory owners in Uttar Pradesh in 2026.",
+    image: "/images/blog/solar_savings.png",
+    author: {
+      name: "Ravi Sharma",
+      image: "/images/blog/author.jpg",
+      designation: "Solar Consultant",
+    },
+    tags: ["solar plastic factory UP", "plastic factory solar Kanpur", "industrial solar UP 2026"],
+    publishDate: "November 2026",
+    slug: "solar-for-plastic-factories-up",
+    readTime: "7 min read",
+  },
+  {
     id: 83,
     title: "Solar for Sugarcane Mills and Khandsari Units in UP 2026: Cut Your UPPCL Bill by 50-70 Percent and Pay Back in 2-4 Years",
     paragraph:
