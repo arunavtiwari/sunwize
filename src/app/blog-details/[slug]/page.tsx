@@ -97,6 +97,7 @@ import SolarRoofStructuralLoadIndia from "@/app/blog-content/solar-roof-structur
 import SolarForDhabasRoadsideUp from "@/app/blog-content/solar-for-dhabas-roadside-up";
 import SolarForSugarcaneMillsUp from "@/app/blog-content/solar-for-sugarcane-mills-up";
 import SolarForPlasticFactoriesUp from "@/app/blog-content/solar-for-plastic-factories-up";
+import SolarForFoodProcessingUnitsUp from "@/app/blog-content/solar-for-food-processing-units-up";
 import BlogCover from "@/components/Blog/BlogCover";
 import blogData from "@/components/Blog/blogData";
 
@@ -195,6 +196,7 @@ const blogContentComponents = {
   "solar-for-dhabas-roadside-up": SolarForDhabasRoadsideUp,
   "solar-for-sugarcane-mills-up": SolarForSugarcaneMillsUp,
   "solar-for-plastic-factories-up": SolarForPlasticFactoriesUp,
+  "solar-for-food-processing-units-up": SolarForFoodProcessingUnitsUp,
 };
 
 function truncate(text: string, max = 160) {

@@ -2,6 +2,22 @@ import { Blog } from "@/types/blog";
 
 const blogData: Blog[] = [
   {
+    id: 85,
+    title: "Solar for Food Processing Units in UP 2026: Cut Your UPPCL Bill by 50-70 Percent and Pay Back in 3-4 Years",
+    paragraph:
+      "Food processing businesses across Lucknow, Kanpur, Barabanki, Unnao, and Sitapur pay UPPCL commercial and industrial bills of Rs 40,000 to Rs 2.5 lakh per month running grinders, mixers, packaging lines, cold rooms, and refrigerated dispatch areas. Their daytime-heavy production shifts align almost perfectly with solar generation hours, large industrial rooftops can accommodate 50 to 200 kW systems, and the 40 percent accelerated depreciation benefit returns Rs 5-7 lakh in year one for businesses in the 30 percent tax bracket - making solar one of the strongest financial investments available to food processing unit owners in Uttar Pradesh in 2026.",
+    image: "/images/blog/solar_savings.png",
+    author: {
+      name: "Ravi Sharma",
+      image: "/images/blog/author.jpg",
+      designation: "Solar Consultant",
+    },
+    tags: ["solar food processing UP", "food factory solar Lucknow", "industrial solar UP 2026"],
+    publishDate: "November 2026",
+    slug: "solar-for-food-processing-units-up",
+    readTime: "7 min read",
+  },
+  {
     id: 84,
     title: "Solar for Plastic Factories in UP 2026: Cut Your UPPCL Bill by 50-70 Percent and Pay Back in 2-4 Years",
     paragraph:
