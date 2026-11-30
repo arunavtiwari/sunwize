@@ -2,6 +2,22 @@ import { Blog } from "@/types/blog";
 
 const blogData: Blog[] = [
   {
+    id: 86,
+    title: "Solar for Leather Tanneries and Shoe Factories in Kanpur 2026: Cut Your UPPCL Bill by 50-70 Percent and Pay Back in 2-4 Years",
+    paragraph:
+      "Leather tanneries, shoe manufacturing units, and leather goods factories in Kanpur&apos;s Jajmau cluster and Unnao Road industrial belt pay UPPCL industrial electricity bills of Rs 35,000 to Rs 3 lakh per month running beam house equipment, drying tunnels, compressors, and finishing machines. Their daytime production shifts align almost perfectly with solar generation hours, large industrial rooftops can accommodate 50 to 150 kW systems, and the 40 percent accelerated depreciation benefit returns Rs 4 to Rs 5 lakh in year one for businesses in the 30 percent tax bracket - making solar one of the strongest financial investments available to Kanpur leather manufacturers in 2026.",
+    image: "/images/blog/solar_savings.png",
+    author: {
+      name: "Ravi Sharma",
+      image: "/images/blog/author.jpg",
+      designation: "Solar Consultant",
+    },
+    tags: ["solar leather factory Kanpur", "tannery solar UP 2026", "industrial solar Kanpur 2026"],
+    publishDate: "November 2026",
+    slug: "solar-for-leather-industry-kanpur-up",
+    readTime: "7 min read",
+  },
+  {
     id: 85,
     title: "Solar for Food Processing Units in UP 2026: Cut Your UPPCL Bill by 50-70 Percent and Pay Back in 3-4 Years",
     paragraph:
