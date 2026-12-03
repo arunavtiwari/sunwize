@@ -2,6 +2,22 @@ import { Blog } from "@/types/blog";
 
 const blogData: Blog[] = [
   {
+    id: 87,
+    title: "Solar for Hosiery and Garment Units in UP 2026: Cut Your UPPCL Bill by 50-70 Percent and Pay Back in 3-4 Years",
+    paragraph:
+      "Hosiery and readymade garment manufacturing units in Kanpur, Lucknow, Barabanki, and Raebareli run knitting machines, compressors, embroidery lines, and sewing floors on three-phase UPPCL connections, paying Rs 40,000 to Rs 1.2 lakh per month in electricity. Their single daytime shift aligns almost perfectly with solar generation hours, large flat industrial rooftops accommodate 30 to 100 kW systems, and the 40 percent accelerated depreciation benefit returns Rs 1.5 to Rs 2 lakh in year one for businesses in the 25-30 percent tax bracket - making solar one of the strongest financial investments available to garment and hosiery unit owners in Uttar Pradesh in 2026.",
+    image: "/images/blog/solar_savings.png",
+    author: {
+      name: "Ravi Sharma",
+      image: "/images/blog/author.jpg",
+      designation: "Solar Consultant",
+    },
+    tags: ["solar hosiery unit UP", "solar garment factory Kanpur", "industrial solar UP 2026"],
+    publishDate: "December 2026",
+    slug: "solar-for-hosiery-garment-units-up",
+    readTime: "7 min read",
+  },
+  {
     id: 86,
     title: "Solar for Leather Tanneries and Shoe Factories in Kanpur 2026: Cut Your UPPCL Bill by 50-70 Percent and Pay Back in 2-4 Years",
     paragraph:
