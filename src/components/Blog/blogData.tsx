@@ -2,6 +2,22 @@ import { Blog } from "@/types/blog";
 
 const blogData: Blog[] = [
   {
+    id: 88,
+    title: "Solar for Footwear Factories in Agra UP 2026: Cut Your UPPCL Bill by 50-70 Percent and Pay Back in 3-4 Years",
+    paragraph:
+      "Agra produces more footwear than any other city in India, and the shoe factories, sandal units, leather goods workshops, and finishing operations in Nunhai, Sikandra, and along Mathura Road pay UPPCL commercial and industrial bills of Rs 45,000 to Rs 1.5 lakh per month running stitching machines, compressors, blowers, and finishing equipment. Their daytime production shifts align almost perfectly with solar generation hours, large industrial rooftops can accommodate 50 to 80 kW systems, and the 40 percent accelerated depreciation benefit returns Rs 2.75 to Rs 3.4 lakh in year one for businesses in the 30 percent tax bracket - making solar one of the strongest financial investments available to Agra footwear manufacturers in 2026.",
+    image: "/images/blog/solar_savings.png",
+    author: {
+      name: "Ravi Sharma",
+      image: "/images/blog/author.jpg",
+      designation: "Solar Consultant",
+    },
+    tags: ["solar footwear factory Agra UP", "shoe factory solar UP 2026", "industrial solar Agra 2026"],
+    publishDate: "December 2026",
+    slug: "solar-for-footwear-factories-agra-up",
+    readTime: "7 min read",
+  },
+  {
     id: 87,
     title: "Solar for Hosiery and Garment Units in UP 2026: Cut Your UPPCL Bill by 50-70 Percent and Pay Back in 3-4 Years",
     paragraph:
