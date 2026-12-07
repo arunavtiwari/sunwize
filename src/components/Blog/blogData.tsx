@@ -2,6 +2,22 @@ import { Blog } from "@/types/blog";
 
 const blogData: Blog[] = [
   {
+    id: 89,
+    title: "Solar for Steel Fabrication and Metal Workshops in UP 2026: Cut Your UPPCL Bill by 60-80 Percent and Pay Back in 3-4 Years",
+    paragraph:
+      "Steel fabrication units, MS structure workshops, and metal processing shops across Lucknow, Kanpur, Unnao, Barabanki, Raebareli, and Sitapur pay UPPCL industrial and commercial electricity bills of Rs 25,000 to Rs 1.8 lakh per month running welding machines, plasma cutters, grinders, lathes, and compressors during daytime shifts that align almost perfectly with solar generation hours. In 2026, rooftop solar has become one of the most financially practical investments for fabrication unit owners in UP, with 40 percent accelerated depreciation returning a significant portion of the system cost in year one and payback periods of three to four years for most mid-size units.",
+    image: "/images/blog/solar_savings.png",
+    author: {
+      name: "Ravi Sharma",
+      image: "/images/blog/author.jpg",
+      designation: "Solar Consultant",
+    },
+    tags: ["solar steel fabrication UP", "solar metal workshop Lucknow", "industrial solar Kanpur 2026"],
+    publishDate: "December 2026",
+    slug: "solar-for-steel-fabrication-up",
+    readTime: "7 min read",
+  },
+  {
     id: 88,
     title: "Solar for Footwear Factories in Agra UP 2026: Cut Your UPPCL Bill by 50-70 Percent and Pay Back in 3-4 Years",
     paragraph:

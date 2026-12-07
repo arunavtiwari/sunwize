@@ -101,6 +101,7 @@ import SolarForFoodProcessingUnitsUp from "@/app/blog-content/solar-for-food-pro
 import SolarForLeatherIndustryKanpurUp from "@/app/blog-content/solar-for-leather-industry-kanpur-up";
 import SolarForHosieryGarmentUnitsUp from "@/app/blog-content/solar-for-hosiery-garment-units-up";
 import SolarForFootwearFactoriesAgraUp from "@/app/blog-content/solar-for-footwear-factories-agra-up";
+import SolarForSteelFabricationUp from "@/app/blog-content/solar-for-steel-fabrication-up";
 import BlogCover from "@/components/Blog/BlogCover";
 import blogData from "@/components/Blog/blogData";
 
@@ -203,6 +204,7 @@ const blogContentComponents = {
   "solar-for-leather-industry-kanpur-up": SolarForLeatherIndustryKanpurUp,
   "solar-for-hosiery-garment-units-up": SolarForHosieryGarmentUnitsUp,
   "solar-for-footwear-factories-agra-up": SolarForFootwearFactoriesAgraUp,
+  "solar-for-steel-fabrication-up": SolarForSteelFabricationUp,
 };
 
 function truncate(text: string, max = 160) {
