@@ -2,6 +2,22 @@ import { Blog } from "@/types/blog";
 
 const blogData: Blog[] = [
   {
+    id: 90,
+    title: "Solar for Chikankari and Embroidery Units in UP 2026: Cut Your UPPCL Bill by 50-70 Percent and Pay Back in 3-5 Years",
+    paragraph:
+      "Lucknow&apos;s chikankari industry employs over 2.5 lakh artisans and generates more than Rs 1,500 crore in annual revenue, with production units in Chowk, Aminabad, Barabanki, and Unnao paying UPPCL commercial bills of Rs 12,000 to Rs 90,000 per month running computerised embroidery machines, dyeing equipment, pressing lines, and air conditioning through long production days. In 2026, rooftop solar has become one of the most financially practical investments for chikankari and embroidery unit owners in UP, with 40 percent accelerated depreciation returning a significant portion of the system cost in year one and payback periods of three to five years for most mid-size operations.",
+    image: "/images/blog/solar_savings.png",
+    author: {
+      name: "Ravi Sharma",
+      image: "/images/blog/author.jpg",
+      designation: "Solar Consultant",
+    },
+    tags: ["solar chikankari unit Lucknow", "solar embroidery factory UP 2026", "solar for handicraft units Lucknow"],
+    publishDate: "December 2026",
+    slug: "solar-for-chikankari-embroidery-units-up",
+    readTime: "7 min read",
+  },
+  {
     id: 89,
     title: "Solar for Steel Fabrication and Metal Workshops in UP 2026: Cut Your UPPCL Bill by 60-80 Percent and Pay Back in 3-4 Years",
     paragraph:
