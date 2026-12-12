@@ -2,6 +2,22 @@ import { Blog } from "@/types/blog";
 
 const blogData: Blog[] = [
   {
+    id: 91,
+    title: "Solar for Diagnostic Centres and Pathology Labs in UP 2026: Cut Your UPPCL Bill by 50-70 Percent and Pay Back in 3-4 Years",
+    paragraph:
+      "Diagnostic centres and pathology labs in Lucknow, Kanpur, Barabanki, and Raebareli pay UPPCL commercial electricity bills of Rs 12,000 to Rs 60,000 per month running haematology analysers, biochemistry machines, centrifuges, reagent refrigerators, and air conditioners for sterile sample rooms. Their concentrated daytime load aligns almost perfectly with solar generation hours, and in 2026 rooftop solar has become one of the most financially practical investments a diagnostic centre owner can make in Uttar Pradesh, with 40 percent accelerated depreciation returning a significant portion of the system cost in year one and payback periods of three to four years for most mid-size labs.",
+    image: "/images/blog/solar_savings.png",
+    author: {
+      name: "Ravi Sharma",
+      image: "/images/blog/author.jpg",
+      designation: "Solar Consultant",
+    },
+    tags: ["solar diagnostic centre UP", "solar pathology lab Lucknow", "diagnostic lab solar UP 2026"],
+    publishDate: "December 2026",
+    slug: "solar-for-diagnostic-labs-up",
+    readTime: "7 min read",
+  },
+  {
     id: 90,
     title: "Solar for Chikankari and Embroidery Units in UP 2026: Cut Your UPPCL Bill by 50-70 Percent and Pay Back in 3-5 Years",
     paragraph:
