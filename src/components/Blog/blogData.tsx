@@ -2,6 +2,22 @@ import { Blog } from "@/types/blog";
 
 const blogData: Blog[] = [
   {
+    id: 92,
+    title: "Solar for Supermarkets and Hypermarkets in UP 2026: Cut Your UPPCL Bill by 50-75 Percent and Pay Back in 2-4 Years",
+    paragraph:
+      "A mid-size supermarket or hypermarket in Lucknow running 2,000 to 6,000 square feet of air-conditioned floor space, refrigerated display counters, LED lighting tracks, and POS systems pays a UPPCL commercial electricity bill of Rs 60,000 to Rs 2.5 lakh every month at Rs 7 to Rs 9 per unit on the LMV-2 commercial tariff. In 2026, rooftop solar has become one of the most financially practical investments for organised retail and grocery businesses in UP, with 40 percent accelerated depreciation returning a significant portion of the system cost in year one, payback periods of two to four years for most mid-size stores, and UPPCL commercial net metering cutting monthly bills by 50 to 75 percent.",
+    image: "/images/blog/solar_savings.png",
+    author: {
+      name: "Ravi Sharma",
+      image: "/images/blog/author.jpg",
+      designation: "Solar Consultant",
+    },
+    tags: ["solar supermarket UP 2026", "solar hypermarket Lucknow", "commercial solar retail UP 2026"],
+    publishDate: "December 2026",
+    slug: "solar-for-supermarkets-hypermarkets-up-2026",
+    readTime: "7 min read",
+  },
+  {
     id: 91,
     title: "Solar for Diagnostic Centres and Pathology Labs in UP 2026: Cut Your UPPCL Bill by 50-70 Percent and Pay Back in 3-4 Years",
     paragraph:
