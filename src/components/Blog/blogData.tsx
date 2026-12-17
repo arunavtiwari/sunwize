@@ -2,6 +2,22 @@ import { Blog } from "@/types/blog";
 
 const blogData: Blog[] = [
   {
+    id: 93,
+    title: "Solar for Cable and Wire Manufacturers in UP 2026: Cut Your UPPCL Bill by 50-70 Percent and Pay Back in 3-4 Years",
+    paragraph:
+      "Cable and wire manufacturing units in Sitapur, Lucknow, Barabanki, Kanpur, and Unnao pay UPPCL industrial and commercial bills of Rs 60,000 to Rs 4 lakh per month running wire drawing machines, extruders, drum winders, and annealing furnaces during daytime shifts that align almost perfectly with solar generation hours. In 2026, rooftop solar has become one of the most financially practical investments for cable and wire manufacturers in UP, with 40 percent accelerated depreciation returning a significant portion of the system cost in year one, GST Input Tax Credit reducing the effective cash outflow further, and UPPCL industrial net metering cutting monthly bills by 50 to 70 percent with payback periods of three to four years.",
+    image: "/images/blog/solar_savings.png",
+    author: {
+      name: "Ravi Sharma",
+      image: "/images/blog/author.jpg",
+      designation: "Solar Consultant",
+    },
+    tags: ["solar cable wire factory UP", "cable manufacturer solar Sitapur", "industrial solar UP 2026"],
+    publishDate: "December 2026",
+    slug: "solar-for-cable-wire-manufacturers-up",
+    readTime: "7 min read",
+  },
+  {
     id: 92,
     title: "Solar for Supermarkets and Hypermarkets in UP 2026: Cut Your UPPCL Bill by 50-75 Percent and Pay Back in 2-4 Years",
     paragraph:
