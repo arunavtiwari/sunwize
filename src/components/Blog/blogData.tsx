@@ -2,6 +2,22 @@ import { Blog } from "@/types/blog";
 
 const blogData: Blog[] = [
   {
+    id: 94,
+    title: "Solar for Bakeries in UP 2026: Cut Your Oven and Refrigeration Electricity Bill and Pay Back in 4-5 Years",
+    paragraph:
+      "A mid-size bakery in Lucknow, Kanpur, Barabanki or Unnao runs electric ovens, mixers, proofers and display chillers that push the UPPCL commercial bill to Rs 25,000 to Rs 80,000 a month at Rs 7 to Rs 9 per unit. Most of that load falls in daylight hours, which suits rooftop solar well. This guide covers system sizing, costs, net metering, accelerated depreciation and practical tips for bakery owners across Uttar Pradesh in 2026.",
+    image: "/images/blog/solar_savings.png",
+    author: {
+      name: "Ravi Sharma",
+      image: "/images/blog/author.jpg",
+      designation: "Solar Consultant",
+    },
+    tags: ["solar for bakeries UP", "bakery solar Lucknow", "commercial solar UP 2026"],
+    publishDate: "December 2026",
+    slug: "solar-for-bakeries-up",
+    readTime: "5 min read",
+  },
+  {
     id: 93,
     title: "Solar for Cable and Wire Manufacturers in UP 2026: Cut Your UPPCL Bill by 50-70 Percent and Pay Back in 3-4 Years",
     paragraph:
