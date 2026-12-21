@@ -107,6 +107,7 @@ import SolarForDiagnosticLabsUp from "@/app/blog-content/solar-for-diagnostic-la
 import SolarForSupermarketsHypermarketsUp2026 from "@/app/blog-content/solar-for-supermarkets-hypermarkets-up-2026";
 import SolarForCableWireManufacturersUp from "@/app/blog-content/solar-for-cable-wire-manufacturers-up";
 import SolarForBakeriesUp from "@/app/blog-content/solar-for-bakeries-up";
+import SolarForCscCyberCafesUp from "@/app/blog-content/solar-for-csc-cyber-cafes-up";
 import BlogCover from "@/components/Blog/BlogCover";
 import blogData from "@/components/Blog/blogData";
 
@@ -215,6 +216,7 @@ const blogContentComponents = {
   "solar-for-supermarkets-hypermarkets-up-2026": SolarForSupermarketsHypermarketsUp2026,
   "solar-for-cable-wire-manufacturers-up": SolarForCableWireManufacturersUp,
   "solar-for-bakeries-up": SolarForBakeriesUp,
+  "solar-for-csc-cyber-cafes-up": SolarForCscCyberCafesUp,
 };
 
 function truncate(text: string, max = 160) {

@@ -2,6 +2,22 @@ import { Blog } from "@/types/blog";
 
 const blogData: Blog[] = [
   {
+    id: 95,
+    title: "Solar for Cyber Cafes and CSC Centres in UP 2026: Cut Your Shop Bill and Replace UPS Batteries",
+    paragraph:
+      "A cyber cafe or Common Service Centre in Lucknow, Kanpur or Barabanki runs computers, printers, scanners and fans for 10 to 12 hours a day, with UPPCL bills of Rs 6,000 to Rs 18,000 a month. This guide covers system sizing, costs, net metering, depreciation and backup options for small digital service shops across Uttar Pradesh in 2026.",
+    image: "/images/blog/solar_savings.png",
+    author: {
+      name: "Ravi Sharma",
+      image: "/images/blog/author.jpg",
+      designation: "Solar Consultant",
+    },
+    tags: ["solar for cyber cafe UP", "CSC centre solar Lucknow", "small commercial solar UP 2026"],
+    publishDate: "December 2026",
+    slug: "solar-for-csc-cyber-cafes-up",
+    readTime: "5 min read",
+  },
+  {
     id: 94,
     title: "Solar for Bakeries in UP 2026: Cut Your Oven and Refrigeration Electricity Bill and Pay Back in 4-5 Years",
     paragraph:
