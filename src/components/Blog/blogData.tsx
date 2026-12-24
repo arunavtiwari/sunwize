@@ -2,6 +2,22 @@ import { Blog } from "@/types/blog";
 
 const blogData: Blog[] = [
   {
+    id: 96,
+    title: "Solar for Bank Branches and ATMs in UP 2026: Cut Your Branch Electricity Bill and Pay Back in 4-5 Years",
+    paragraph:
+      "A bank branch or ATM kiosk in Lucknow, Kanpur or Barabanki runs air conditioners, servers and an around-the-clock ATM, with UPPCL bills of Rs 20,000 to Rs 60,000 a month. This guide covers system sizing, costs, depreciation, rented premises, net metering and backup options for banks and ATMs across Uttar Pradesh in 2026.",
+    image: "/images/blog/solar_savings.png",
+    author: {
+      name: "Ravi Sharma",
+      image: "/images/blog/author.jpg",
+      designation: "Solar Consultant",
+    },
+    tags: ["solar for bank branches UP", "ATM solar Lucknow", "commercial solar UP 2026"],
+    publishDate: "December 2026",
+    slug: "solar-for-bank-branches-atm-up",
+    readTime: "5 min read",
+  },
+  {
     id: 95,
     title: "Solar for Cyber Cafes and CSC Centres in UP 2026: Cut Your Shop Bill and Replace UPS Batteries",
     paragraph:
