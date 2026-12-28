@@ -2,6 +2,22 @@ import { Blog } from "@/types/blog";
 
 const blogData: Blog[] = [
   {
+    id: 97,
+    title: "Solar for Dry Cleaners and Laundries in UP 2026: Cut Your Steam, Dryer and Boiler Electricity Bill",
+    paragraph:
+      "A dry cleaning shop or laundry in Lucknow, Kanpur or Barabanki runs steam boilers, dryers and washer-extractors for 10 hours a day, with UPPCL bills of Rs 15,000 to Rs 60,000 a month. This guide covers system sizing, costs, net metering, depreciation and solar water heating for laundries across Uttar Pradesh in 2026.",
+    image: "/images/blog/solar_savings.png",
+    author: {
+      name: "Ravi Sharma",
+      image: "/images/blog/author.jpg",
+      designation: "Solar Consultant",
+    },
+    tags: ["solar for dry cleaners UP", "laundry solar Lucknow", "small commercial solar UP 2026"],
+    publishDate: "December 2026",
+    slug: "solar-for-dry-cleaners-laundries-up",
+    readTime: "5 min read",
+  },
+  {
     id: 96,
     title: "Solar for Bank Branches and ATMs in UP 2026: Cut Your Branch Electricity Bill and Pay Back in 4-5 Years",
     paragraph:
