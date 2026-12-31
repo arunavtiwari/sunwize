@@ -2,6 +2,22 @@ import { Blog } from "@/types/blog";
 
 const blogData: Blog[] = [
   {
+    id: 98,
+    title: "Solar for Tailoring Shops and Boutiques in UP 2026: Cut Your Sewing, Pressing and Cooling Electricity Bill",
+    paragraph:
+      "A tailoring shop or boutique in Lucknow, Kanpur or Barabanki runs sewing machines, steam irons, embroidery units and cooling for 10 to 12 hours a day, with UPPCL bills of Rs 4,000 to Rs 20,000 a month. This guide covers system sizing, costs, PM Surya Ghar subsidy for home-based boutiques, net metering and rented shop tips across Uttar Pradesh in 2026.",
+    image: "/images/blog/solar_savings.png",
+    author: {
+      name: "Ravi Sharma",
+      image: "/images/blog/author.jpg",
+      designation: "Solar Consultant",
+    },
+    tags: ["solar for tailoring shops UP", "boutique solar Lucknow", "small commercial solar UP 2026"],
+    publishDate: "December 2026",
+    slug: "solar-for-tailoring-boutiques-up",
+    readTime: "5 min read",
+  },
+  {
     id: 97,
     title: "Solar for Dry Cleaners and Laundries in UP 2026: Cut Your Steam, Dryer and Boiler Electricity Bill",
     paragraph:
